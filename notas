@@ -1,0 +1,5 @@
+'''Si media ≈ mediana → distribución simétrica
+
+Si media > mediana → distribución sesgada a la derecha
+
+Si media < mediana → distribución sesgada a la izquierda'''
